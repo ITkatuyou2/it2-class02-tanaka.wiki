@@ -1,4 +1,4 @@
-# Welcome to （チーム名）
+# Welcome to ITkatuyou2
 
 # メンバー
 - 29988777 多摩大郎
